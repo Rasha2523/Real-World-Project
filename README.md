@@ -30,6 +30,12 @@ Key Findings:
 * Compared workplace experiences across different employee tenure groups.
 * Identified areas where workplace improvements may be needed.
 
+Dashboard Screenshort:
+<img width="973" height="540" alt="Screenshot 2026-12-28 202835" src="https://github.com/user-attachments/assets/9da8cba3-23d3-4d7f-a497-d72baa01abab" />
+<img width="973" height="540" alt="Screenshot 2026-12-28 202835" src="https://github.com/user-attachments/assets/efc17ec8-f674-4dc5-92cb-7f43703d4e8f" />
+
+
+
 Project Type:
 
 Real-World Data Analytics Project
